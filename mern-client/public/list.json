@@ -1,0 +1,50 @@
+[
+    {
+        "Id":1,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    },
+    {
+        "Id":2,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    },
+    {
+        "Id":3,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    },
+    {
+        "Id":3,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    },
+    {
+        "Id":3,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    },
+    {
+        "Id":4,
+        "Name":"Story Book",
+        "Description":"this book have stories",
+        "Price":0,
+        "Category":"Free",
+        "Image":"bookstore.jpg"
+    }
+]
